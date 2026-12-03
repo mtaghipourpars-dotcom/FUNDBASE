@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "availability_state": "BLOCKED",
+  "reason": "BLK-001: Target https://app.fundbase.ir/ returned a client-rendered #root shell and headless browser capture is unavailable in this environment. No routes may be invented without direct evidence.",
+  "source": "Phase 00 Preflight (EV-0001, EV-0002)",
+  "updated_at": "2026-12-03T09:46:00Z",
+  "items": []
+}

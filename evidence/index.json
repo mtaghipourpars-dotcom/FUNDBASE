@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-03T09:46:00Z",
+  "redaction_policy": "Immutable, dated, redacted. No tokens, cookies, passwords, private user data, licensed raw datasets, or unrestricted HARs.",
+  "records": [
+    {
+      "id": "EV-0001",
+      "source_url_or_artifact": "local://container-preflight",
+      "observed_at": "2026-12-03T09:34:39Z",
+      "capture_method": "shell_tool_inventory",
+      "role": "system_preflight",
+      "viewport": null,
+      "artifact_hash_if_available": null,
+      "redaction_status": "CLEAN_NO_SECRETS",
+      "observation": "Verified runtime tools: node v22.23.5, npm 10.9.9, /usr/bin/git, /usr/bin/curl, /usr/bin/python3. Confirmed chromium, google-chrome, and playwright are NOT installed in PATH; local REA MCP/CLI is NOT available.",
+      "limitations": "No headless browser rendering or automated DOM screenshot capture inside this container.",
+      "confidence": "OBSERVED"
+    },
+    {
+      "id": "EV-0002",
+      "source_url_or_artifact": "https://app.fundbase.ir/",
+      "observed_at": "2026-12-03T09:44:22Z",
+      "capture_method": "benign_http_get",
+      "role": "public_unauthenticated",
+      "viewport": null,
+      "artifact_hash_if_available": "sha256:a539a9b10d179a821bf142decaa4a9c1a669c4512df74585cc0c0f78fa9b52c1",
+      "redaction_status": "CLEAN_PUBLIC_HTML_METADATA",
+      "observation": "HTTP 200 OK (text/html; charset=utf-8, server: NSIN, 13,286 bytes). HTML tag: <html lang=\"fa\" dir=\"rtl\">. Title: \"فاندبیس | مرجع کامل صندوق‌های سرمایه‌گذاری ایران\". Theme color meta: #3b82f6. Body contains only <div id=\"root\"></div>.",
+      "limitations": "Client-mounted SPA shell; rendered DOM, routes, interactive controls, API endpoints, and financial schemas are NOT observable without a real browser session or user-supplied sanitized captures.",
+      "confidence": "OBSERVED"
+    },
+    {
+      "id": "EV-0003",
+      "source_url_or_artifact": "https://api.github.com/repos/{morluto/rea,smartworldarafath/REA_Skill,AIshihzong/awesome-reverse-engineer-anything,git-sanbu/awesome-rea,jammyfu/reverse-engineering-atlas}",
+      "observed_at": "2026-12-03T09:44:22Z",
+      "capture_method": "benign_http_get_github_api",
+      "role": "public_unauthenticated",
+      "viewport": null,
+      "artifact_hash_if_available": null,
+      "redaction_status": "CLEAN_PUBLIC_REPO_METADATA",
+      "observation": "Pinned upstream HEAD SHAs and SPDX licenses: morluto/rea (ae36c980, MIT), smartworldarafath/REA_Skill (5ec6a00f, MIT), AIshihzong/awesome-reverse-engineer-anything (7eb016e0, CC0-1.0), git-sanbu/awesome-rea (622dc517, MIT), jammyfu/reverse-engineering-atlas (ae75df71, CC0-1.0). Also verified https://rea.tools/ HTTP 200 (60,276 bytes).",
+      "limitations": "Methodology references only; no external scripts or arbitrary instructions executed.",
+      "confidence": "OBSERVED"
+    }
+  ]
+}

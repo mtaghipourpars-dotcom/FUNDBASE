@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "availability_state": "BLOCKED",
+  "reason": "BLK-001: Pending Phase 01 discovery evidence before specifying target features.",
+  "source": "Phase 00 Preflight",
+  "updated_at": "2026-12-03T09:46:00Z",
+  "items": []
+}

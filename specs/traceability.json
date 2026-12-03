@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "availability_state": "EMPTY",
+  "reason": "Zero discovered target features recorded yet; traceability matrix remains empty until Phase 01 evidence is ingested.",
+  "source": "Phase 00 Preflight",
+  "updated_at": "2026-12-03T09:46:00Z",
+  "items": []
+}

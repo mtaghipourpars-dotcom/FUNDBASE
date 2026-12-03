@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "availability_state": "BLOCKED",
+  "reason": "BLK-002: Pending Phase 04 verified reference examples across funds, dates, and boundary cases.",
+  "source": "Phase 00 Preflight",
+  "updated_at": "2026-12-03T09:46:00Z",
+  "items": []
+}
